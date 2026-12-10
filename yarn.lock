@@ -2619,6 +2619,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"axios@npm:0.21.0":
+  version: 0.21.0
+  resolution: "axios@npm:0.21.0"
+  dependencies:
+    follow-redirects: "npm:^1.10.0"
+  checksum: 10/1ef4a523d0a0e0ed1b9fbf686324e7de2d4989bb9c7cc4ddc8679c2bea9bed828a792d2a22181ffb6e095a656ca00f4a305c6e1e0e2d3bf44a0b823e82bf9fc9
+  languageName: node
+  linkType: hard
+
 "b4a@npm:^1.6.4":
   version: 1.8.0
   resolution: "b4a@npm:1.8.0"
@@ -4982,6 +4991,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"follow-redirects@npm:^1.10.0":
+  version: 1.16.3
+  resolution: "follow-redirects@npm:1.16.3"
+  peerDependenciesMeta:
+    debug:
+      optional: true
+  checksum: 10/ac3b15f7d18c26be8b38fb314d271b8def49f710388eea76079721792ef1b828fdb6696cacc92962f54bcd2462479fdcf33497502dc20ed0a5a8be1afb092215
+  languageName: node
+  linkType: hard
+
 "follow-redirects@npm:^1.15.11":
   version: 1.16.0
   resolution: "follow-redirects@npm:1.16.0"
@@ -7173,6 +7192,7 @@ __metadata:
     "@lezer/highlight": "npm:^1.2.3"
     "@popperjs/core": "npm:^2.11.8"
     assets-webpack-plugin: "npm:^7.1.1"
+    axios: "npm:0.21.0"
     babel-loader: "npm:^10.1.1"
     basic-auth-connect: "npm:^1.1.0"
     body-parser: "npm:^2.2.2"
@@ -7220,6 +7240,7 @@ __metadata:
     mongodb-memory-server: "npm:^11.0.1"
     mongodb-query-parser: "npm:^4.7.8"
     morgan: "npm:^1.10.1"
+    node-fetch: "npm:2.6.0"
     node-html-parser: "npm:^7.1.0"
     nodemon: "npm:^3.1.11"
     pbkdf2: "npm:3.1.2"
@@ -7230,6 +7251,7 @@ __metadata:
     style-loader: "npm:^4.0.0"
     supertest: "npm:^7.2.2"
     ua-parser-js: "npm:0.7.22"
+    underscore: "npm:1.12.0"
     webpack: "npm:^5.106.2"
     webpack-cli: "npm:^6.0.1"
     ws: "npm:7.4.6"
@@ -7445,6 +7467,13 @@ __metadata:
   dependencies:
     debug: "npm:^4.3.4"
   checksum: 10/5488ead794bd506894ddd8f3ac6240615e625ce56241ed6ff41a5ff46bdf495a81881bef6d25a3aa16d25f742e86e5629c2d052cd2f60530db3a85b2b1bd146c
+  languageName: node
+  linkType: hard
+
+"node-fetch@npm:2.6.0":
+  version: 2.6.0
+  resolution: "node-fetch@npm:2.6.0"
+  checksum: 10/49604f97b69a23dccaaf5552f19d8a5a4896b1fdf5b8e085c4a3bc5602ba9a50bb11463c380b8cd08611d9fd320f30e692b60bd06b480f9a65bf1822857ecea7
   languageName: node
   linkType: hard
 
@@ -9935,6 +9964,13 @@ __metadata:
   version: 2.0.5
   resolution: "undefsafe@npm:2.0.5"
   checksum: 10/f42ab3b5770fedd4ada175fc1b2eb775b78f609156f7c389106aafd231bfc210813ee49f54483d7191d7b76e483bc7f537b5d92d19ded27156baf57592eb02cc
+  languageName: node
+  linkType: hard
+
+"underscore@npm:1.12.0":
+  version: 1.12.0
+  resolution: "underscore@npm:1.12.0"
+  checksum: 10/90ad1e6d19c1aa86027d23a5990eafb9af42e00fc694e830b407f95c5cbde07b9b5bed2b9bf4bb8f0264150df6e37c12e26453e6ca8d52e6bb6d40685892f0a0
   languageName: node
   linkType: hard
 
