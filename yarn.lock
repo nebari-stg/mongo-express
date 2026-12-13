@@ -7256,6 +7256,7 @@ __metadata:
     protobufjs: "npm:7.2.6"
     renderjson-2: "npm:^2.0.1"
     serve-favicon: "npm:^2.5.1"
+    shell-quote: "npm:1.7.2"
     style-loader: "npm:^4.0.0"
     supertest: "npm:^7.2.2"
     systeminformation: "npm:5.3.1"
@@ -9040,6 +9041,13 @@ __metadata:
   version: 3.0.0
   resolution: "shebang-regex@npm:3.0.0"
   checksum: 10/1a2bcae50de99034fcd92ad4212d8e01eedf52c7ec7830eedcf886622804fe36884278f2be8be0ea5fde3fd1c23911643a4e0f726c8685b61871c8908af01222
+  languageName: node
+  linkType: hard
+
+"shell-quote@npm:1.7.2":
+  version: 1.7.2
+  resolution: "shell-quote@npm:1.7.2"
+  checksum: 10/5d7540d320ee5acb5a1d5ca3163d5706fbe055cc4e0adf6f1f85ef8f54c55b453c492d125c450f20d9bec223dcac9df4c74510b4ea3ff4c24f15f7d848a0fc4c
   languageName: node
   linkType: hard
 
