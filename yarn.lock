@@ -6559,10 +6559,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jsrsasign@npm:8.0.19":
-  version: 8.0.19
-  resolution: "jsrsasign@npm:8.0.19"
-  checksum: 10/387d3e32db53486793b939de0fc43f8cb2bbc1b964d0091ea4c60de7444c6ce7893b8a718804c28154f106cfd38b125bcb218f8d1e8aabeeaa30d83230298f22
+"jsrsasign@npm:8.0.16":
+  version: 8.0.16
+  resolution: "jsrsasign@npm:8.0.16"
+  checksum: 10/fb60efa38291f48428ac6b4c442076db5fbcce6b9c9dd4119ec04e4ac63467ff8fb2a7e9c99ba2cb3e986ba1c3e7f6446889b2dbe3bbce04579caff137c32bc6
   languageName: node
   linkType: hard
 
@@ -7255,7 +7255,7 @@ __metadata:
     immutable: "npm:4.3.5"
     jquery: "npm:3.5.0"
     jsonwebtoken: "npm:8.5.1"
-    jsrsasign: "npm:8.0.19"
+    jsrsasign: "npm:8.0.16"
     linkify-it: "npm:5.0.1"
     marked: "npm:4.0.10"
     memorystore: "npm:^1.6.7"
