@@ -61,7 +61,7 @@
     "immutable": "4.3.5",
     "jquery": "3.5.0",
     "jsonwebtoken": "8.5.1",
-    "jsrsasign": "8.0.19",
+    "jsrsasign": "8.0.16",
     "linkify-it": "5.0.1",
     "marked": "4.0.10",
     "memorystore": "^1.6.7",
