@@ -4007,15 +4007,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dot-prop@npm:4.2.0":
-  version: 4.2.0
-  resolution: "dot-prop@npm:4.2.0"
-  dependencies:
-    is-obj: "npm:^1.0.0"
-  checksum: 10/e98b892290fb497be837bbb72d6ef15b238d961bc889a0bd9854641b2ed000e2b1ccafbf7cd454b95aa199e74c3b9578ad6ffe01e3ea13a0a9933a3945e24368
-  languageName: node
-  linkType: hard
-
 "dotenv@npm:^17.4.2":
   version: 17.4.2
   resolution: "dotenv@npm:17.4.2"
@@ -6028,13 +6019,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"is-obj@npm:^1.0.0":
-  version: 1.0.1
-  resolution: "is-obj@npm:1.0.1"
-  checksum: 10/3ccf0efdea12951e0b9c784e2b00e77e87b2f8bd30b42a498548a8afcc11b3287342a2030c308e473e93a7a19c9ea7854c99a8832a476591c727df2a9c79796c
-  languageName: node
-  linkType: hard
-
 "is-path-cwd@npm:^2.0.0":
   version: 2.2.0
   resolution: "is-path-cwd@npm:2.2.0"
@@ -6556,13 +6540,6 @@ __metadata:
     json-schema: "npm:0.4.0"
     verror: "npm:1.10.0"
   checksum: 10/fcfca5b55f83e1b8be5f932c71754bd37afd2611f81685abd05689e8ce718a91155ff7bd5b94c65ce483a787b5c43c6d0c18c1d2259fca5bb61a3f8ea2e29c0a
-  languageName: node
-  linkType: hard
-
-"jsrsasign@npm:8.0.16":
-  version: 8.0.16
-  resolution: "jsrsasign@npm:8.0.16"
-  checksum: 10/fb60efa38291f48428ac6b4c442076db5fbcce6b9c9dd4119ec04e4ac63467ff8fb2a7e9c99ba2cb3e986ba1c3e7f6446889b2dbe3bbce04579caff137c32bc6
   languageName: node
   linkType: hard
 
@@ -7233,7 +7210,6 @@ __metadata:
     css-loader: "npm:^7.1.4"
     csurf: "npm:1.11.0"
     cypress: "npm:^15.14.0"
-    dot-prop: "npm:4.2.0"
     dotenv: "npm:^17.4.2"
     ejs: "npm:3.1.6"
     errorhandler: "npm:1.5.2"
@@ -7255,7 +7231,6 @@ __metadata:
     immutable: "npm:4.3.5"
     jquery: "npm:3.5.0"
     jsonwebtoken: "npm:8.5.1"
-    jsrsasign: "npm:8.0.16"
     linkify-it: "npm:5.0.1"
     marked: "npm:4.0.10"
     memorystore: "npm:^1.6.7"
@@ -7275,7 +7250,6 @@ __metadata:
     serve-favicon: "npm:^2.5.1"
     style-loader: "npm:^4.0.0"
     supertest: "npm:^7.2.2"
-    trim-newlines: "npm:3.0.0"
     ua-parser-js: "npm:0.7.22"
     webpack: "npm:^5.106.2"
     webpack-cli: "npm:^6.0.1"
@@ -9770,13 +9744,6 @@ __metadata:
   bin:
     tree-kill: cli.js
   checksum: 10/49117f5f410d19c84b0464d29afb9642c863bc5ba40fcb9a245d474c6d5cc64d1b177a6e6713129eb346b40aebb9d4631d967517f9fbe8251c35b21b13cd96c7
-  languageName: node
-  linkType: hard
-
-"trim-newlines@npm:3.0.0":
-  version: 3.0.0
-  resolution: "trim-newlines@npm:3.0.0"
-  checksum: 10/ad99b771e7e6fc785cfdd60f3eeb794a6f2f230dd291987107974abd0c95a051d7cf3b6d45b542a59bfe67eb680c5b259ec19741e6fdfdbee0ab783ab8861585
   languageName: node
   linkType: hard
 
