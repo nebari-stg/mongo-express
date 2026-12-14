@@ -46,7 +46,7 @@
     "cookie-parser": "1.4.7",
     "cross-env": "^7.0.3",
     "csurf": "1.11.0",
-    "dot-prop": "4.2.0",
+    "dot-prop": "4.2.1",
     "dotenv": "^17.4.2",
     "ejs": "3.1.6",
     "errorhandler": "1.5.2",
