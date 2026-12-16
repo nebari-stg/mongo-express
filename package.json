@@ -73,7 +73,6 @@
     "protobufjs": "7.2.6",
     "renderjson-2": "^2.0.1",
     "serve-favicon": "^2.5.1",
-    "trim-newlines": "3.0.0",
     "ua-parser-js": "0.7.22",
     "ws": "7.4.6"
   },
